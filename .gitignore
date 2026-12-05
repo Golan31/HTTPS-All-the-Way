@@ -1,0 +1,43 @@
+# Local .terraform directories
+.terraform/
+.terraform.tfstate.lock.info
+
+# Terraform state (may contain secrets)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash and override logs
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI / variable files that may hold secrets
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Provider / plan artifacts
+*.tfplan
+tfplan
+.terraform.lock.hcl.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.iml
+
+# Local credentials / keys
+*.pem
+*.key
+credentials.json
+service-account*.json
+.env
+.env.*
